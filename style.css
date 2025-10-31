@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #000010, #000);
+}
+
+canvas {
+  display: block;
+  filter: drop-shadow(0 0 15px #ff004c)
+          drop-shadow(0 0 30px #ff6600)
+          drop-shadow(0 0 45px #ff3300);
+  transition: filter 1s ease-in-out;
+}
+
+body.color1 canvas { filter: drop-shadow(0 0 15px #ff004c) drop-shadow(0 0 30px #ff6600); }
+body.color2 canvas { filter: drop-shadow(0 0 15px #00ffcc) drop-shadow(0 0 30px #0099ff); }
+body.color3 canvas { filter: drop-shadow(0 0 15px #ffcc00) drop-shadow(0 0 30px #ff6600); }
